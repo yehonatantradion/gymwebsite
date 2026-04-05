@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse Gym | חדר כושר שמזיז אותך קדימה</title>
+  <meta
+    name="description"
+    content="אתר תדמית רספונסיבי לחדר כושר עם טופס שליחת לידים למייל ואפשרות יצירת קשר בוואטסאפ."
+  />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo">PULSE<span>GYM</span></a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="פתח תפריט ניווט"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#about">עלינו</a>
+        <a href="#classes">אימונים</a>
+        <a href="#trainers">מאמנים</a>
+        <a href="#pricing">מחירים</a>
+        <a href="#contact" class="nav-cta">השארת פרטים</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">חזק יותר. מהיר יותר. ממוקד יותר.</p>
+          <h1>חדר כושר מודרני שנותן לך תוצאות אמיתיות</h1>
+          <p class="hero-text">
+            אימוני כוח, חיטוב, פונקציונלי ו-HIIT באווירה מקצועית עם ציוד מתקדם,
+            מאמנים מנוסים ותוכניות שמותאמות בדיוק לקצב שלך.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">לצפייה בחבילות</a>
+            <a href="#contact" class="btn btn-secondary">לתיאום אימון ניסיון</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <strong>1200+</strong>
+              <span>מתאמנים פעילים</span>
+            </div>
+            <div class="stat-card">
+              <strong>25</strong>
+              <span>שיעורים בשבוע</span>
+            </div>
+            <div class="stat-card">
+              <strong>7</strong>
+              <span>מאמנים מקצועיים</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-panel">
+            <div class="panel-badge">פתוחים 24/6</div>
+            <h2>תוכנית שמתאימה לך</h2>
+            <p>
+              בין אם המטרה שלך היא מסה, ירידה באחוזי שומן או שיפור כושר —
+              אנחנו בונים לך מסלול ברור, מדיד ומתקדם.
+            </p>
+            <ul>
+              <li>אבחון ראשוני ללא עלות</li>
+              <li>תוכנית אימונים מותאמת אישית</li>
+              <li>ליווי מקצועי לאורך כל הדרך</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">למה לבחור בנו</p>
+          <h2>כל מה שצריך כדי להתקדם במקום אחד</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon">01</div>
+            <h3>ציוד מתקדם</h3>
+            <p>אזור משקולות חופשיות, מכונות כוח, אירובי ועמדות פונקציונליות ברמה גבוהה.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">02</div>
+            <h3>ליווי אישי</h3>
+            <p>צוות מקצועי שמלווה אותך בכניסה, בבניית תוכנית ובהתקדמות לאורך הדרך.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">03</div>
+            <h3>שיעורים מגוונים</h3>
+            <p>אימוני HIIT, כוח, פילאטיס, TRX, פונקציונלי ועוד — לכל רמה ולכל מטרה.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">04</div>
+            <h3>שעות נוחות</h3>
+            <p>פתוח מהבוקר המוקדם עד הלילה כדי שתוכל להתאמן מתי שבאמת מתאים לך.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="classes" id="classes">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">האימונים שלנו</p>
+          <h2>תבחר את הקצב שמתאים לך</h2>
+        </div>
+
+        <div class="classes-grid">
+          <article class="class-card">
+            <span class="class-tag">פופולרי</span>
+            <h3>כוח ובניית שריר</h3>
+            <p>אימונים ממוקדים לשיפור ביצועים, עלייה במסה ובניית טכניקה נכונה.</p>
+          </article>
+
+          <article class="class-card">
+            <span class="class-tag">אנרגיה גבוהה</span>
+            <h3>HIIT ושריפת שומן</h3>
+            <p>אימונים קצרים, אינטנסיביים ומדויקים שמרימים דופק ומביאים תוצאות.</p>
+          </article>
+
+          <article class="class-card">
+            <span class="class-tag">שליטה ויציבה</span>
+            <h3>פונקציונלי ו-Core</h3>
+            <p>שילוב של כוח, יציבה, ניידות ועבודה חכמה על כל הגוף.</p>
+          </article>
+        </div>
+
+        <div class="schedule-box">
+          <div class="schedule-copy">
+            <p class="eyebrow">מערכת שעות לדוגמה</p>
+            <h3>שיעורים לאורך כל השבוע</h3>
+            <p>אפשר להחליף כאן את השעות והשיעורים לפי הלו"ז של חדר הכושר שלך.</p>
+          </div>
+
+          <div class="schedule-table-wrapper">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th>יום</th>
+                  <th>07:00</th>
+                  <th>18:00</th>
+                  <th>20:00</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ראשון</td>
+                  <td>כוח</td>
+                  <td>פונקציונלי</td>
+                  <td>HIIT</td>
+                </tr>
+                <tr>
+                  <td>שלישי</td>
+                  <td>Core</td>
+                  <td>TRX</td>
+                  <td>כוח</td>
+                </tr>
+                <tr>
+                  <td>חמישי</td>
+                  <td>פילאטיס</td>
+                  <td>HIIT</td>
+                  <td>פונקציונלי</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trainers" id="trainers">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">הצוות שלנו</p>
+          <h2>מאמנים שחיים תוצאות</h2>
+        </div>
+
+        <div class="trainers-grid">
+          <article class="trainer-card">
+            <div class="trainer-avatar">א</div>
+            <h3>איתי לוי</h3>
+            <p class="trainer-role">מאמן כוח ותזונת ספורט</p>
+            <p>מתמחה בבניית תוכניות לעלייה במסת שריר ושיפור ביצועים.</p>
+          </article>
+
+          <article class="trainer-card">
+            <div class="trainer-avatar">נ</div>
+            <h3>נועה כהן</h3>
+            <p class="trainer-role">מאמנת פונקציונלי ו-HIIT</p>
+            <p>מתמקדת בירידה באחוזי שומן, סיבולת ועבודה חכמה לכל הרמות.</p>
+          </article>
+
+          <article class="trainer-card">
+            <div class="trainer-avatar">ש</div>
+            <h3>שחר אדרי</h3>
+            <p class="trainer-role">מאמן אישי ושיקום תנועה</p>
+            <p>משלב טכניקה, יציבה וניידות כדי לשפר ביצועים בלי לפגוע בגוף.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">מחירים</p>
+          <h2>חבילות שמתאימות לכל קצב</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Basic</h3>
+            <p class="price">149₪ <span>/ לחודש</span></p>
+            <ul>
+              <li>כניסה חופשית לחדר הכושר</li>
+              <li>אימון היכרות</li>
+              <li>גישה לאפליקציה</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary full">אני רוצה להתחיל</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="price-badge">הכי משתלם</div>
+            <h3>Pro</h3>
+            <p class="price">229₪ <span>/ לחודש</span></p>
+            <ul>
+              <li>כניסה חופשית</li>
+              <li>כל השיעורים הקבוצתיים</li>
+              <li>בדיקת התקדמות חודשית</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary full">בחר חבילת Pro</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Elite</h3>
+            <p class="price">399₪ <span>/ לחודש</span></p>
+            <ul>
+              <li>הכול מחבילת Pro</li>
+              <li>2 אימונים אישיים בחודש</li>
+              <li>ליווי אישי צמוד</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary full">לתיאום שיחה</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">מה אומרים עלינו</p>
+          <h2>מתאמנים שמרגישים את ההבדל</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p>"אחרי חודשיים כבר הרגשתי שינוי אמיתי בכוח ובביטחון. מקום ברמה גבוהה מאוד."</p>
+            <footer>— דניאל, בן 24</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>"הגעתי בלי כיוון, וקיבלתי תוכנית ברורה ומקצועית. הצוות פה באמת רואה אותך."</p>
+            <footer>— מאיה, בת 27</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>"גם האווירה וגם הציוד ברמה מעולה. זה המקום הראשון שהתמדתי בו באמת."</p>
+            <footer>— עידו, בן 31</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">דברו איתנו</p>
+          <h2>רוצה להתחיל? השאר פרטים ונחזור אליך</h2>
+          <p>
+            הטופס מחובר ל-EmailJS לשליחת לידים למייל, ובנוסף יש כפתור מעבר מהיר לוואטסאפ.
+          </p>
+
+          <div class="contact-list">
+            <div>
+              <strong>טלפון</strong>
+              <span>03-5551234</span>
+            </div>
+            <div>
+              <strong>כתובת</strong>
+              <span>רחוב האימון 12, תל אביב</span>
+            </div>
+            <div>
+              <strong>שעות פעילות</strong>
+              <span>א'-ה' 06:00–23:00 | ו' 06:00–16:00</span>
+            </div>
+          </div>
+
+          <a
+            id="whatsappLink"
+            class="btn btn-whatsapp contact-whatsapp"
+            href="#"
+            target="_blank"
+            rel="noopener"
+          >
+            מעבר מהיר לוואטסאפ
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label for="from_name">שם מלא</label>
+          <input
+            type="text"
+            id="from_name"
+            name="from_name"
+            placeholder="הכנס שם מלא"
+            required
+          />
+
+          <label for="from_phone">טלפון</label>
+          <input
+            type="tel"
+            id="from_phone"
+            name="from_phone"
+            placeholder="הכנס מספר טלפון"
+            required
+          />
+
+          <label for="from_email">אימייל</label>
+          <input
+            type="email"
+            id="from_email"
+            name="from_email"
+            placeholder="הכנס כתובת אימייל"
+          />
+
+          <label for="goal">סוג מטרה</label>
+          <select id="goal" name="goal" required>
+            <option value="">בחר מטרה</option>
+            <option value="עלייה במסת שריר">עלייה במסת שריר</option>
+            <option value="ירידה במשקל">ירידה במשקל</option>
+            <option value="חיטוב">חיטוב</option>
+            <option value="שיפור כושר כללי">שיפור כושר כללי</option>
+          </select>
+
+          <label for="message">הודעה</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="ספר לנו מה המטרה שלך"
+          ></textarea>
+
+          <button type="submit" class="btn btn-primary full">שלח פרטים למייל</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Pulse Gym. כל הזכויות שמורות.</p>
+      <a href="#top">חזרה למעלה</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
